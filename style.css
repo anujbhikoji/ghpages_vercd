@@ -1,0 +1,63 @@
+/* General body style */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f2f5;
+  margin: 0;
+  padding: 0;
+}
+
+/* Header */
+header {
+  background-color: #0078D7;
+  color: white;
+  text-align: center;
+  padding: 20px 0;
+}
+
+/* Navigation bar */
+nav {
+  background-color: #333;
+  text-align: center;
+  padding: 10px 0;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  padding: 10px 20px;
+}
+
+nav a:hover {
+  background-color: #575757;
+}
+
+/* Main content */
+main {
+  text-align: center;
+  padding: 40px;
+}
+
+/* Button */
+button {
+  background-color: #0078D7;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #005fa3;
+}
+
+/* Footer */
+footer {
+  background-color: #0078D7;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+}
